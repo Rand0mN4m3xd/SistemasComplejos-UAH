@@ -1,0 +1,1316 @@
+[{
+  "evidencia": "Eren Jaeger, quien presenció cómo uno de los titanes devoró a su madre",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Titán Colosal"
+},{
+  "evidencia": "Mikasa, su amiga acogida por su familia",
+  "origen": "Mikasa Ackerman",
+  "tipo": "familia_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren, en compañía de Mikasa y Armin, se unen al ejército",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Eren, en compañía de Mikasa y Armin, se unen al ejército",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "la aparición de un Titán Colosal provocó el avance de los titanes regulares",
+  "origen": "Titán Colosal",
+  "tipo": "enemigo_de",
+  "destino": "Humanidad"
+},{
+  "evidencia": "El Titán Acorazado, quien, con una envestida a gran velocidad sobre la puerta interior",
+  "origen": "Titán Acorazado",
+  "tipo": "enemigo_de",
+  "destino": "Humanidad"
+},{
+  "evidencia": "Eren, en compañía de Mikasa y Armin, se unen al ejército para iniciar su entrenamiento como futuros soldados",
+  "origen": "Eren Yeager",
+  "tipo": "subordinado_de",
+  "destino": "Ejército"
+},{
+  "evidencia": "Mikasa, su amiga acogida por su familia",
+  "origen": "Mikasa Ackerman",
+  "tipo": "protege_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Después de lo sucedido con Eren y Armin, ahora Mikasa tendrá su momento.",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Después de lo sucedido con Eren y Armin, ahora Mikasa tendrá su momento.",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Mikasa, Armin y Connie vuelven a encarrilarse",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Connie Springer"
+},{
+  "evidencia": "Mikasa, Armin y Connie vuelven a encarrilarse",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Connie Springer"
+},{
+  "evidencia": "Eren finalmente está a los brazos de sus compañeros y amigos.",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Eren finalmente está a los brazos de sus compañeros y amigos.",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Eren, Armin y Mikasa se ven envueltos",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Eren, Armin y Mikasa se ven envueltos",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Eren, Armin y Mikasa se ven envueltos",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Los jóvenes cadetes estarán dispuestos a dar lo mejor de sí para la defensa",
+  "origen": "Eren Yeager",
+  "tipo": "subordinado_de",
+  "destino": "Dot Pixis"
+},{
+  "evidencia": "Los jóvenes cadetes estarán dispuestos a dar lo mejor de sí para la defensa",
+  "origen": "Armin Arlert",
+  "tipo": "subordinado_de",
+  "destino": "Dot Pixis"
+},{
+  "evidencia": "Los jóvenes cadetes estarán dispuestos a dar lo mejor de sí para la defensa",
+  "origen": "Mikasa Ackerman",
+  "tipo": "subordinado_de",
+  "destino": "Dot Pixis"
+},{
+  "evidencia": "El comandante Pixis ahora estará a cargo de todo",
+  "origen": "Dot Pixis",
+  "tipo": "lidera_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Armin hiciera todo lo posible por despertar a Eren de su descanso",
+  "origen": "Armin Arlert",
+  "tipo": "protege_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "observado por el comandante Erwin y Levi.",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Eren ahora está en posesión del Cuerpo de Exploración.",
+  "origen": "Cuerpo de Exploración",
+  "tipo": "lidera_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "observado por el comandante Erwin y Levi.",
+  "origen": "Erwin Smith",
+  "tipo": "comanda_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "observado por el comandante Erwin y Levi.",
+  "origen": "Levi Ackerman",
+  "tipo": "subordinado_de",
+  "destino": "Erwin Smith"
+},{
+  "evidencia": "el Cuerpo de Exploración inicia su 57ª expedición",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "el escuadrón de Levi",
+  "origen": "Levi Ackerman",
+  "tipo": "lidera_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Krista va a su rescate",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Jean Kirstein"
+},{
+  "evidencia": "Krista va a su rescate",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Krista va a su rescate",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "persecución del escuadrón de Levi por la Titán Hembra",
+  "origen": "Annie Leonhart",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Femenina"
+},{
+  "evidencia": "persecución del escuadrón de Levi por la Titán Hembra",
+  "origen": "Annie Leonhart",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren piensa enfrentarla transformándose",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Erwin reflexiona la hipótesis de que haya alguien dentro del cuerpo de la Titán Hembra, que esté haciéndose pasar por uno del Cuerpo de Exploración",
+  "origen": "Erwin Smith",
+  "tipo": "enemigo_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Jean, Armin y Reiner quedan inmovilizados",
+  "origen": "Jean Kirstein",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Jean, Armin y Reiner quedan inmovilizados",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "la infiltrada matara a Gunther",
+  "origen": "Annie Leonhart",
+  "tipo": "enemigo_de",
+  "destino": "Gunther Schultz"
+},{
+  "evidencia": "esta se convierte en titán",
+  "origen": "Titán Femenina",
+  "tipo": "nombre_titan_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Eren sigue confiando en su tropa",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "son asesinados por la Titán Hembra",
+  "origen": "Titán Femenina",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren vuelve muy enojado convirtiéndose en titán",
+  "origen": "Titán de Ataque",
+  "tipo": "nombre_titan_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Mikasa y Levi la siguen sin que esta se dé cuenta",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Mikasa y Levi logran neutralizar a la Titán Hembra",
+  "origen": "Mikasa Ackerman",
+  "tipo": "enemigo_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Armin trata de escapar con él",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "pide ayuda a Annie",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Eren debe de tomar una decisión importante al estar impactado sobre la identidad de la Titán Hembra",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Eren se convierte en titán y lucha contra la Titán Hembra",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Annie se rodea con un cristal que la cubre completamente.",
+  "origen": "Annie Leonhart",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Femenina"
+},{
+  "evidencia": "Eren y el Cuerpo de Exploración consiguieran acorralar a Annie",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Hange y su equipo descubren un titán sellado",
+  "origen": "Hange Zoë",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "todos los soldados son enviados por Mike Zacharius",
+  "origen": "Mike Zacharius",
+  "tipo": "comanda_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "es capturado por un misterioso titán cubierto de pelo que es capaz de hablar",
+  "origen": "Zeke Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Bestia"
+},{
+  "evidencia": "El Titán Bestia le quita su equipo y lo deja ser devorado por los otros titanes",
+  "origen": "Zeke Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Mike Zacharius"
+},{
+  "evidencia": "después de partir, escucha al titán que se encuentra sobre su hogar darle la bienvenida",
+  "origen": "Connie Springer",
+  "tipo": "enemigo_de",
+  "destino": "Titán Mandíbula"
+},{
+  "evidencia": "el pastor Nick ... da el nombre de alguien que puede hacerlo: Krista Lenz",
+  "origen": "Krista Lenz",
+  "tipo": "aliado_de",
+  "destino": "Pastor Nick"
+},{
+  "evidencia": "luego de que Reiner sacara esos pensamientos de su mente",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Connie Springer"
+},{
+  "evidencia": "Erwin es informado de que la Muralla Rose fue abierta",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "Ymir decida actuar, lanzándose contra los titanes y revelando su secreto: puede transformarse en titán",
+  "origen": "Ymir",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Mandíbula"
+},{
+  "evidencia": "Reiner le revela a Eren que él es el Titán Acorazado",
+  "origen": "Reiner Braun",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Acorazado"
+},{
+  "evidencia": "Bertolt el Titán Colosal",
+  "origen": "Bertholt Hoover",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Colosal"
+},{
+  "evidencia": "Eren se dispone a combatir contra el Titán Acorazado... consigue la suficiente determinación como para transformarse",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Eren recuerda que doce horas antes, el informe de Hange indicaba como principales sospechosos de ser cómplices de Annie Leonhart a Reiner y Bertolt",
+  "origen": "Annie Leonhart",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Femenina"
+},{
+  "evidencia": "Krista le revela su verdadero nombre: Historia.",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Ymir"
+},{
+  "evidencia": "Eren recuerda las técnicas que Annie le enseñó durante sus días de entrenamiento",
+  "origen": "Annie Leonhart",
+  "tipo": "mentor_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Sorpresivamente, Reiner le revela a Eren que él es el Titán Acorazado y Bertolt el Titán Colosal",
+  "origen": "Reiner Braun",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Mikasa ataca rápidamente a ambos",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Historia intenta convencer a Hange de que Ymir no es una enemiga de la humanidad",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "Reiner le revela a Eren que él es el Titán Acorazado y Bertolt el Titán Colosal y le pide acompañarlos a su ciudad natal.",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Bertholt Hoover"
+},{
+  "evidencia": "El combate entre Eren y el Titán Acorazado",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Titán Acorazado"
+},{
+  "evidencia": "Reiner y Bertolt",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Bertholt Hoover"
+},{
+  "evidencia": "Eren e Ymir son secuestrados por Reiner y Bertolt",
+  "origen": "Reiner Braun",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren e Ymir son secuestrados por Reiner y Bertolt",
+  "origen": "Bertholt Hoover",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "el comandante Erwin, ahora al tanto de la situación, prepara una operación de rescate.",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "Hannes intenta animar a Mikasa y Armin",
+  "origen": "Hannes",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Hannes intenta animar a Mikasa y Armin",
+  "origen": "Hannes",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Ymir está obsesionada con llevarse a Historia con ella",
+  "origen": "Ymir",
+  "tipo": "aliado_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Titán Acorazado",
+  "origen": "Titán Acorazado",
+  "tipo": "nombre_titan_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Titán Colosal",
+  "origen": "Titán Colosal",
+  "tipo": "nombre_titan_de",
+  "destino": "Bertholt Hoover"
+},{
+  "evidencia": "el comandante Erwin... prepara una operación de rescate",
+  "origen": "Erwin Smith",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "los miembros del Cuerpo les dan caza para intentar salvar a Eren y a Historia",
+  "origen": "Cuerpo de Exploración",
+  "tipo": "protege_a",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "el titán que devoró a su madre hace cinco años",
+  "origen": "Titán Sonriente",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Hannes intenta combatir contra el titán y vengar a Carla",
+  "origen": "Hannes",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "vengar a Carla por lo ocurrido aquel día en Shiganshina",
+  "origen": "Carla Yeager",
+  "tipo": "familia_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "el capitán Levi y su nuevo escuadrón",
+  "origen": "Levi Ackerman",
+  "tipo": "lidera_a",
+  "destino": "Escuadrón Levi"
+},{
+  "evidencia": "la Policía Militar Central",
+  "origen": "Kenny Ackerman",
+  "tipo": "lidera_a",
+  "destino": "Policía Militar Central"
+},{
+  "evidencia": "la visita inesperada de Kenny",
+  "origen": "Kenny Ackerman",
+  "tipo": "enemigo_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "perder a los miembros del escuadrón Hange",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Rod Reiss se reencuentra con su hija Historia",
+  "origen": "Rod Reiss",
+  "tipo": "padre_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Erwin le revela su plan de destronar al actual rey y sustituirlo por la legítima heredera al trono, Historia",
+  "origen": "Erwin Smith",
+  "tipo": "aliado_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Levi convence a Dimo Reeves de unirse al Cuerpo de Exploración",
+  "origen": "Dimo Reeves",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Mikasa y sus compañeros toman el carruaje",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Al reunirse con el comandante Pixis de las Tropas de Guarnición",
+  "origen": "Dot Pixis",
+  "tipo": "lidera_a",
+  "destino": "Tropas de Guarnición"
+},{
+  "evidencia": "Levi y su escuadrón",
+  "origen": "Levi Ackerman",
+  "tipo": "lidera_a",
+  "destino": "Escuadrón de Levi"
+},{
+  "evidencia": "Hange y Moblit en colaboración con Flegel",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Moblit Berner"
+},{
+  "evidencia": "Erwin es llevado a la corte real",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "Grisha había encontrado a la Familia Reiss con el objetivo de robar el poder",
+  "origen": "Grisha Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Familia Reiss"
+},{
+  "evidencia": "tras una breve batalla. A las afueras de la capilla Reiss",
+  "origen": "Grisha Yeager",
+  "tipo": "transmite_titan_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Rod relata que ese mismo día, Grisha había encontrado a la Familia Reiss con el objetivo de robar el poder que se encontraba en posesión de su hija mayor Frieda",
+  "origen": "Grisha Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Frieda Reiss"
+},{
+  "evidencia": "Rod prepara a Historia para que sea ella quien recupere el poder que Grisha le robó a la Familia Reiss",
+  "origen": "Rod Reiss",
+  "tipo": "padre_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Rod prepara a Historia para que sea ella quien recupere el poder que Grisha le robó a la Familia Reiss en el pasado",
+  "origen": "Rod Reiss",
+  "tipo": "padre_de",
+  "destino": "Frieda Reiss"
+},{
+  "evidencia": "él fue quien acabó con la vida de su padre al haberlo devorado",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "ayudar a su compañero en aprietos",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "esta al recordar la promesa que le hizo a Ymir",
+  "origen": "Historia Reiss",
+  "tipo": "aliado_de",
+  "destino": "Ymir"
+},{
+  "evidencia": "Hange en compañía de Levi y su escuadrón",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "null",
+  "origen": "Titán Fundador",
+  "tipo": "nombre_titan_de",
+  "destino": "Frieda Reiss"
+},{
+  "evidencia": "null",
+  "origen": "Titán de Ataque",
+  "tipo": "nombre_titan_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "consiguen la ayuda de estos",
+  "origen": "Marlowe Freudenberg",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Historia mata a su padre cortando el punto vital del titán",
+  "origen": "Historia Reiss",
+  "tipo": "familia_de",
+  "destino": "Rod Reiss"
+},{
+  "evidencia": "Kenny Ackerman... el hermano mayor de su difunta madre",
+  "origen": "Kenny Ackerman",
+  "tipo": "familia_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "el tiempo que pasó cuidando a Levi",
+  "origen": "Kenny Ackerman",
+  "tipo": "mentor_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Historia se presenta como la auténtica reina de las murallas",
+  "origen": "Historia Reiss",
+  "tipo": "lidera_a",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "el Cuerpo de Exploración toma la decisión de matar a Rod",
+  "origen": "Cuerpo de Exploración",
+  "tipo": "enemigo_de",
+  "destino": "Rod Reiss"
+},{
+  "evidencia": "el instructor de reclutas Shadis en los recuerdos de su padre",
+  "origen": "Keith Shadis",
+  "tipo": "mentor_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "tras la transformación de Rod Reiss en un titán",
+  "origen": "Rod Reiss",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Fundador"
+},{
+  "evidencia": "el Cuerpo de Exploración... miembros del Cuerpo de Exploración llevan a cabo una delicada maniobra",
+  "origen": "Levi Ackerman",
+  "tipo": "subordinado_de",
+  "destino": "Erwin Smith"
+},{
+  "evidencia": "Eren bebe un extraño líquido que le da el poder de endurecer su cuerpo",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "los miembros del Cuerpo de Exploración llevan a cabo una delicada maniobra para derrotar a Rod Reiss",
+  "origen": "Levi Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Levi recibió de Kenny poco antes de su muerte",
+  "origen": "Levi Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Kenny Ackerman"
+},{
+  "evidencia": "el Cuerpo de Exploración decide relajarse un poco mientras comen juntos",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "el Cuerpo de Exploración decide relajarse un poco mientras comen juntos",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Erwin ordena dar inicio al plan",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren desciende al interior de Shiganshina y se transforma en titán para combatir a su némesis Reiner",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Eren desciende al interior de Shiganshina y se transforma en titán para combatir a su némesis Reiner",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "reaparecen Reiner Braun y el Titán Bestia",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "el Titán Bestia arroje a Bertolt",
+  "origen": "Zeke Yeager",
+  "tipo": "aliado_de",
+  "destino": "Bertolt Hoover"
+},{
+  "evidencia": "Bertolt provoca grandes daños en la ciudad al transformarse en el Titán Colosal",
+  "origen": "Bertolt Hoover",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Colosal"
+},{
+  "evidencia": "Reiner Braun y el Titán Bestia",
+  "origen": "Reiner Braun",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Acorazado"
+},{
+  "evidencia": "el Titán Bestia",
+  "origen": "Zeke Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Bestia"
+},{
+  "evidencia": "Erwin ordena dar inicio al plan",
+  "origen": "Erwin Smith",
+  "tipo": "lidera_a",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Jean comanda al Escuadrón de Levi",
+  "origen": "Levi Ackerman",
+  "tipo": "lidera_a",
+  "destino": "Jean Kirstein"
+},{
+  "evidencia": "Eren y las lanzas relámpago",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Jean Kirstein"
+},{
+  "evidencia": "Bertolt Hoover el Titán Colosal",
+  "origen": "Titán Colosal",
+  "tipo": "nombre_titan_de",
+  "destino": "Bertolt Hoover"
+},{
+  "evidencia": "Zeke extermina al resto de los reclutas",
+  "origen": "Zeke Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Erwin Smith"
+},{
+  "evidencia": "Levi logra acercarse por sorpresa y vencerlo",
+  "origen": "Levi Ackerman",
+  "tipo": "enemigo_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Titán Cuadrúpedo que interviene y salva a Zeke",
+  "origen": "Titán Cuadrúpedo",
+  "tipo": "aliado_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Hange logran vencer al Titán Acorazado",
+  "origen": "Hange Zoë",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Reiner Braun es el Titán Acorazado",
+  "origen": "Titán Acorazado",
+  "tipo": "nombre_titan_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Eren llora al ver el cuerpo de su amigo Armin",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Zeke se parece a su padre, Grisha",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Zeke se parece a su padre, Grisha",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Armin Arlert es el heredero de los poderes del Titán Colosal",
+  "origen": "Titán Colosal",
+  "tipo": "nombre_titan_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Un pequeño Grisha se embarca en una breve aventura, junto a su hermana menor Faye",
+  "origen": "Grisha Yeager",
+  "tipo": "familia_de",
+  "destino": "Faye Yeager"
+},{
+  "evidencia": "Levi decide usarla en Erwin",
+  "origen": "Levi Ackerman",
+  "tipo": "subordinado_de",
+  "destino": "Erwin Smith"
+},{
+  "evidencia": "detienen la pelea entre Mikasa y Levi",
+  "origen": "Mikasa Ackerman",
+  "tipo": "enemigo_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Eren pide a Levi que le entregue el suero de titán",
+  "origen": "Eren Yeager",
+  "tipo": "subordinado_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Grisha y Faye salen de Liberio",
+  "origen": "Grisha Yeager",
+  "tipo": "familia_de",
+  "destino": "Faye Yeager"
+},{
+  "evidencia": "su futura esposa Dina Fritz, con quien tiene un hijo llamado Zeke",
+  "origen": "Grisha Yeager",
+  "tipo": "cónyuge_de",
+  "destino": "Dina Fritz"
+},{
+  "evidencia": "con quien tiene un hijo llamado Zeke",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "su futura esposa Dina Fritz",
+  "origen": "Dina Fritz",
+  "tipo": "familia_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Grisha es salvado por Kruger, quién le revela ser el búho",
+  "origen": "Eren Kruger",
+  "tipo": "mentor_de",
+  "destino": "Grisha Yeager"
+},{
+  "evidencia": "Kruger deberá hacer que Grisha herede su poder de titán, el llamado Titán de Ataque",
+  "origen": "Titán de Ataque",
+  "tipo": "nombre_titan_de",
+  "destino": "Eren Kruger"
+},{
+  "evidencia": "Kruger deberá hacer que Grisha herede su poder de titán, el llamado Titán de Ataque",
+  "origen": "Titán de Ataque",
+  "tipo": "nombre_titan_de",
+  "destino": "Grisha Yeager"
+},{
+  "evidencia": "Eren y Mikasa son liberados de sus celdas",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Mikasa Ackerman"
+},{
+  "evidencia": "Zeke Jaeger y Reiner Braun puedan comenzar el ataque",
+  "origen": "Zeke Yeager",
+  "tipo": "aliado_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "El Titán Carguero y el Mandíbula se encargan de despejar las trincheras",
+  "origen": "Titán Carguero",
+  "tipo": "aliado_de",
+  "destino": "Titán Mandíbula"
+},{
+  "evidencia": "Eren, quién, gracias a los recuerdos de su padre, sabe que hay enemigos",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "plan que fracasa por la traición de Zeke",
+  "origen": "Zeke Yeager",
+  "tipo": "traicionó_a",
+  "destino": "Grisha Yeager"
+},{
+  "evidencia": "Reiner Braun comparte algunas de sus experiencias en la isla, desconcertando a su prima Gabi",
+  "origen": "Reiner Braun",
+  "tipo": "familia_de",
+  "destino": "Gabi Braun"
+},{
+  "evidencia": "Falco Grice sigue luchando con su entrenamiento como Guerrero, convenciéndose cada vez más de que no tiene esperanza de heredar el Titán Blindado y salvar la vida de Gabi Braun",
+  "origen": "Falco Grice",
+  "tipo": "familia_de",
+  "destino": "Gabi Braun"
+},{
+  "evidencia": "Marcel lo había elegido para heredar el Titán Blindado en lugar de su hermano",
+  "origen": "Marcel Galliard",
+  "tipo": "hermano_de",
+  "destino": "Porco Galliard"
+},{
+  "evidencia": "Reiner Braun recuerda sus últimos días de entrenamiento como Guerrero, cuando él, Bertholdt Hoover, Annie Leonhart y Marcel Galliard fueron enviados a la Isla Paradis",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Bertholdt Hoover"
+},{
+  "evidencia": "Reiner Braun recuerda sus últimos días de entrenamiento como Guerrero, cuando él, Bertholdt Hoover, Annie Leonhart y Marcel Galliard fueron enviados a la Isla Paradis",
+  "origen": "Reiner Braun",
+  "tipo": "aliado_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Marcel lo había elegido para heredar el Titán Blindado en lugar de su hermano",
+  "origen": "Reiner Braun",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Acorazado"
+},{
+  "evidencia": "Willy Tybur, el líder de la familia Tybur, poseedora del Titán Martillo de Guerra",
+  "origen": "Willy Tybur",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Martillo de Guerra"
+},{
+  "evidencia": "Zeke Jaeger informa a los Guerreros",
+  "origen": "Zeke Jaeger",
+  "tipo": "lidera_a",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Theo Magath se encuentra con Willy Tybur, el líder de la familia Tybur",
+  "origen": "Theo Magath",
+  "tipo": "aliado_de",
+  "destino": "Willy Tybur"
+},{
+  "evidencia": "Eren Jaeger explica que está aquí por la misma razón por la que Reiner fue a la Isla Paradis",
+  "origen": "Eren Jaeger",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "El Titán Fundador ha pasado ahora a manos de Eren",
+  "origen": "Eren Jaeger",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Fundador"
+},{
+  "evidencia": "Zeke Jaeger informa a los Guerreros y a Colt Grice",
+  "origen": "Zeke Jaeger",
+  "tipo": "lidera_a",
+  "destino": "Colt Grice"
+},{
+  "evidencia": "Marcel lo había elegido para heredar el Titán Blindado",
+  "origen": "Marcel Galliard",
+  "tipo": "mentor_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Willy Tybur y Theo Magath son conscientes de que sus enemigos probablemente atacarán el evento",
+  "origen": "Willy Tybur",
+  "tipo": "aliado_de",
+  "destino": "Theo Magath"
+},{
+  "evidencia": "el Titán de Ataque de Eren Jaeger devora a Willy",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Lara Tybur se transforma en el Titán Martillo de Guerra",
+  "origen": "Lara Tybur",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Martillo de Guerra"
+},{
+  "evidencia": "salvado por Mikasa Ackermann",
+  "origen": "Mikasa Ackerman",
+  "tipo": "protege_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren es salvado por Levi Ackermann",
+  "origen": "Levi Ackerman",
+  "tipo": "protege_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Pieck se muestra inicialmente optimista sobre las posibilidades de Marley",
+  "origen": "Pieck Finger",
+  "tipo": "leal_a",
+  "destino": "Marley"
+},{
+  "evidencia": "Pieck y Porco Galliard... presencian la aparición del Cuerpo de Exploración",
+  "origen": "Pieck Finger",
+  "tipo": "aliado_de",
+  "destino": "Porco Galliard"
+},{
+  "evidencia": "Falco Grice interviene... a punto de ser asesinada cuando Falco Grice interviene",
+  "origen": "Falco Grice",
+  "tipo": "protege_a",
+  "destino": "Pieck Finger"
+},{
+  "evidencia": "Zeke en realidad estaba trabajando con el Cuerpo de Exploración",
+  "origen": "Zeke Yeager",
+  "tipo": "aliado_de",
+  "destino": "Cuerpo de Exploración"
+},{
+  "evidencia": "Falco Grice intenta detenerla [a Gabi Braun]",
+  "origen": "Falco Grice",
+  "tipo": "aliado_de",
+  "destino": "Gabi Braun"
+},{
+  "evidencia": "Zeke Yeager, quien les transmite un plan para proteger al pueblo eldiano",
+  "origen": "Zeke Yeager",
+  "tipo": "lidera_a",
+  "destino": "Voluntarios Anti-Marleyanos"
+},{
+  "evidencia": "Eren Jaeger repele a un cansado Reiner Braun",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Hange Zoë está descontenta con Eren",
+  "origen": "Hange Zoë",
+  "tipo": "rival_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Jean culpa las acciones de Eren por su pérdida",
+  "origen": "Jean Kirschtein",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "antes de que el hermano de Falco, Colt, pueda detenerlos",
+  "origen": "Colt Grice",
+  "tipo": "familia_de",
+  "destino": "Falco Grice"
+},{
+  "evidencia": "Annie Leonhart mientras habla con ella en su cristal",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Zeke Jaeger y los Voluntarios Anti-Marleyanos",
+  "origen": "Zeke Jaeger",
+  "tipo": "aliado_de",
+  "destino": "Voluntarios Anti-Marleyanos"
+},{
+  "evidencia": "Kiyomi Azumabito, presentó un plan en tres partes",
+  "origen": "Kiyomi Azumabito",
+  "tipo": "enviada_de",
+  "destino": "Hizuru"
+},{
+  "evidencia": "el comportamiento de Eren Jaeger desconcierta a quienes lo rodean",
+  "origen": "Eren Jaeger",
+  "tipo": "enemigo_de",
+  "destino": "Ejército de Paradis"
+},{
+  "evidencia": "retrasar la transferencia del Titán Bestia de Zeke a ella",
+  "origen": "Zeke Jaeger",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Bestia"
+},{
+  "evidencia": "Gabi Braun y Falco Grice escapan de la prisión",
+  "origen": "Gabi Braun",
+  "tipo": "familia_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Kaya, una de las huérfanas que vive y trabaja con ellos",
+  "origen": "Kaya",
+  "tipo": "protegida_por",
+  "destino": "Familia Braus"
+},{
+  "evidencia": "Nicolo atiende a la familia Braus en el restaurante",
+  "origen": "Nicolo",
+  "tipo": "aliado_de",
+  "destino": "Familia Braus"
+},{
+  "evidencia": "Nicolo ataca a Gabi con una botella de vino cuando se entera de que ella es quien mató a Sasha Braus",
+  "origen": "Nicolo",
+  "tipo": "enemigo_de",
+  "destino": "Gabi Braun"
+},{
+  "evidencia": "Dhalis Zachary es asesinado por una bomba colocada por los jaegeristas",
+  "origen": "Dhalis Zachary",
+  "tipo": "enemigo_de",
+  "destino": "Eren Jaeger"
+},{
+  "evidencia": "Hange Zoë se ve obligada a lidiar con la insubordinación cuando Floch Forster",
+  "origen": "Floch Forster",
+  "tipo": "subordinado_de",
+  "destino": "Eren Jaeger"
+},{
+  "evidencia": "Levi Ackermann desconfía de él",
+  "origen": "Levi Ackermann",
+  "tipo": "enemigo_de",
+  "destino": "Zeke Jaeger"
+},{
+  "evidencia": "Onyankopon le cuenta a Hange Zoë que Yelena fue quien los organizó",
+  "origen": "Yelena",
+  "tipo": "lidera_a",
+  "destino": "Voluntarios Anti-Marleyanos"
+},{
+  "evidencia": "Armin cuestiona los motivos de Eren para atacar a Liberio",
+  "origen": "Armin Arlert",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Mikasa cree que está siendo manipulado",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "criticara Armin por dejarse influenciar por los recuerdos de Bertholdt Hoover",
+  "origen": "Bertholdt Hoover",
+  "tipo": "nombre_titan_de",
+  "destino": "Armin Arlert"
+},{
+  "evidencia": "Levi Ackermann recibe la noticia de la muerte de Dhalis Zachary y le indica a un mensajero que informe a Dot Pyxis",
+  "origen": "Levi Ackerman",
+  "tipo": "subordinado_de",
+  "destino": "Dhalis Zachary"
+},{
+  "evidencia": "Zeke se libera de sus ataduras y emite un grito penetrante",
+  "origen": "Zeke Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Levi aprovecha el Bosque de Titanes para tomar ventaja y derrotarlo",
+  "origen": "Levi Ackerman",
+  "tipo": "enemigo_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Floch Forster lidera a los Jaegeristas",
+  "origen": "Floch Forster",
+  "tipo": "lidera_a",
+  "destino": "Jaegeristas"
+},{
+  "evidencia": "jura heredar el Titán Bestia de él",
+  "origen": "Tom Xaver",
+  "tipo": "mentor_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Zeke activa la Lanza del Trueno, detonándola y tomando por sorpresa a Levi Ackermann",
+  "origen": "Zeke Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Levi Ackerman"
+},{
+  "evidencia": "Pieck, disfrazada, se acerca a Eren y afirma que desea ayudarlo a destruir Marley",
+  "origen": "Pieck Finger",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "Eren lucha junto a los Jaegeristas contra los marleyanos",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Jaegeristas"
+},{
+  "evidencia": "Porco Galliard, Pieck Finger y Gabi Braun escapan del enfrentamiento",
+  "origen": "Porco Galliard",
+  "tipo": "aliado_de",
+  "destino": "Pieck Finger"
+},{
+  "evidencia": "se encuentran con el General Theo Magath",
+  "origen": "Theo Magath",
+  "tipo": "lidera_a",
+  "destino": "Porco Galliard"
+},{
+  "evidencia": "Armin Arlert intenta sugerir que Eren solo está aparentando cooperar con Yelena",
+  "origen": "Yelena",
+  "tipo": "aliado_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "null",
+  "origen": "Zeke Yeager",
+  "tipo": "hermano_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "null",
+  "origen": "Titán Bestia",
+  "tipo": "nombre_titan_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "null",
+  "origen": "Titán Mandíbula",
+  "tipo": "nombre_titan_de",
+  "destino": "Porco Galliard"
+},{
+  "evidencia": "null",
+  "origen": "Titán Carro",
+  "tipo": "nombre_titan_de",
+  "destino": "Pieck Finger"
+},{
+  "evidencia": "null",
+  "origen": "Titán Fundador",
+  "tipo": "nombre_titan_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "su hermano mayor, Zeke",
+  "origen": "Zeke Yeager",
+  "tipo": "hermano_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "quien comienza a repeler a los demás Titanes que lo atacan",
+  "origen": "Zeke Yeager",
+  "tipo": "protege_a",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "derribando su Titán Bestia",
+  "origen": "Zeke Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Bestia"
+},{
+  "evidencia": "Cuando Falco Grice sale de la sede... avista a su hermano Colt",
+  "origen": "Colt Grice",
+  "tipo": "hermano_de",
+  "destino": "Falco Grice"
+},{
+  "evidencia": "Gabi Braun, quien finalmente se da cuenta de que no hay demonios en la isla",
+  "origen": "Gabi Braun",
+  "tipo": "aliado_de",
+  "destino": "Falco Grice"
+},{
+  "evidencia": "Zeke ordena al recién transformado Falco que ataque a Reiner Braun",
+  "origen": "Falco Grice",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Mandíbula"
+},{
+  "evidencia": "Zeke ordena al recién transformado Falco que ataque a Reiner Braun",
+  "origen": "Falco Grice",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Eren atrapa a Reiner agarrándolo",
+  "origen": "Eren Yeager",
+  "tipo": "enemigo_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Eren atrapa a Reiner agarrándolo y endureciendo su Titán",
+  "origen": "Eren Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Gabi Braun, quien le dispara en el cuello",
+  "origen": "Gabi Braun",
+  "tipo": "enemigo_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "su padre, Grisha",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Eren Yeager"
+},{
+  "evidencia": "su padre, Grisha",
+  "origen": "Grisha Yeager",
+  "tipo": "padre_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "Grisha revela que fue llevado aquí por recuerdos futuros que recibió a través del Titán de Ataque",
+  "origen": "Grisha Yeager",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán de Ataque"
+},{
+  "evidencia": "Grisha planea matarla para obtener el Titán Fundador",
+  "origen": "Frieda Reiss",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Fundador"
+},{
+  "evidencia": "la familia real solía dar órdenes a su ancestro Ymir",
+  "origen": "Ymir Fritz",
+  "tipo": "ancestro_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Zeke ordena a Ymir Fritz que elimine la capacidad",
+  "origen": "Zeke Yeager",
+  "tipo": "comanda_a",
+  "destino": "Ymir Fritz"
+},{
+  "evidencia": "Eren Jaeger le confió sus planes hace diez meses.",
+  "origen": "Floch Forster",
+  "tipo": "leal_a",
+  "destino": "Eren Jaeger"
+},{
+  "evidencia": "Hange Zoë y Levi Ackermann llegan a un acuerdo para trabajar juntos con Theo Magath y Pieck Finger.",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Levi Ackermann"
+},{
+  "evidencia": "Hange Zoë y Levi Ackermann llegan a un acuerdo para trabajar juntos con Theo Magath y Pieck Finger.",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Theo Magath"
+},{
+  "evidencia": "Hange Zoë y Levi Ackermann llegan a un acuerdo para trabajar juntos con Theo Magath y Pieck Finger.",
+  "origen": "Levi Ackermann",
+  "tipo": "aliado_de",
+  "destino": "Pieck Finger"
+},{
+  "evidencia": "Armin Arlelt y Gabi Braun intentan alcanzar a Conny Springer antes de que pueda sacrificar a Falco Grice",
+  "origen": "Armin Arlelt",
+  "tipo": "protege_a",
+  "destino": "Falco Grice"
+},{
+  "evidencia": "Gabi Braun salva a Kaya de un Titán",
+  "origen": "Gabi Braun",
+  "tipo": "protege_a",
+  "destino": "Kaya"
+},{
+  "evidencia": "Gabi Braun intenta proteger a su primo",
+  "origen": "Gabi Braun",
+  "tipo": "familia_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Onyankopon intenta apelar a Jean Kirschtein para que lo comprenda",
+  "origen": "Onyankopon",
+  "tipo": "aliado_de",
+  "destino": "Jean Kirschtein"
+},{
+  "evidencia": "Hitch Dreyse se reencuentra inesperadamente con Annie Leonhart y la ayuda a escapar",
+  "origen": "Hitch Dreyse",
+  "tipo": "aliado_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Reiner Braun asume la responsabilidad de eso [muerte de Marco Bodt]",
+  "origen": "Reiner Braun",
+  "tipo": "traicionó_a",
+  "destino": "Marco Bodt"
+},{
+  "evidencia": "el Titán de la Carreta carga y escapa después de arrebatar a Jean y a los prisioneros",
+  "origen": "Titán Carro",
+  "tipo": "nombre_titan_de",
+  "destino": "Pieck Finger"
+},{
+  "evidencia": "Zeke Jaeger ahora causan estragos",
+  "origen": "Titán Bestia",
+  "tipo": "nombre_titan_de",
+  "destino": "Zeke Jaeger"
+},{
+  "evidencia": "su madre para hacerla humana nuevamente",
+  "origen": "Conny Springer",
+  "tipo": "familia_de",
+  "destino": "Madre de Conny Springer"
+},{
+  "evidencia": "Annie explica los complejos sentimientos... lo único que quiere hacer ahora es reunirse con su padre.",
+  "origen": "Annie Leonhart",
+  "tipo": "familia_de",
+  "destino": "Padre de Annie Leonhart"
+},{
+  "evidencia": "null",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Armin Arlelt"
+},{
+  "evidencia": "Las fuerzas combinadas de los Exploradores restantes de Hange Zoë y los Guerreros restantes de Theo Magath",
+  "origen": "Hange Zoë",
+  "tipo": "aliado_de",
+  "destino": "Theo Magath"
+},{
+  "evidencia": "Armin Arlelt y Conny Springer intentan lograr esto a través de un engaño",
+  "origen": "Armin Arlert",
+  "tipo": "aliado_de",
+  "destino": "Conny Springer"
+},{
+  "evidencia": "Mikasa Ackermann y otros, donde pueden ser protegidos mientras Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas.",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Annie Leonhart"
+},{
+  "evidencia": "Mikasa Ackermann y otros, donde pueden ser protegidos mientras Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas.",
+  "origen": "Mikasa Ackerman",
+  "tipo": "aliado_de",
+  "destino": "Reiner Braun"
+},{
+  "evidencia": "Floch Forster decide que sería más seguro eliminar a los Azumabito",
+  "origen": "Floch Forster",
+  "tipo": "enemigo_de",
+  "destino": "Kiyomi Azumabito"
+},{
+  "evidencia": "Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas",
+  "origen": "Annie Leonhart",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Femenina"
+},{
+  "evidencia": "Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas",
+  "origen": "Reiner Braun",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Acorazado"
+},{
+  "evidencia": "el ataque de Falco Grice en su primera transformación como el Titán Mandíbula",
+  "origen": "Falco Grice",
+  "tipo": "nombre_titan_de",
+  "destino": "Titán Mandíbula"
+},{
+  "evidencia": "él [Magath] se queda atrás. Junto con Keith Sadies, Magath aborda un crucero",
+  "origen": "Theo Magath",
+  "tipo": "aliado_de",
+  "destino": "Keith Sadies"
+},{
+  "evidencia": "Eren Jaeger abandonó a los Exploradores y comenzó a actuar por su cuenta, diciéndoles que seguiría el plan de su hermano Zeke.",
+  "origen": "Eren Yeager",
+  "tipo": "hermano_de",
+  "destino": "Zeke Yeager"
+},{
+  "evidencia": "cómo confió en Floch Forster que solo pretendía seguir el plan de Zeke",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Floch Forster"
+},{
+  "evidencia": "cómo intentó sin éxito persuadir a Historia Reiss de luchar o huir",
+  "origen": "Eren Yeager",
+  "tipo": "aliado_de",
+  "destino": "Historia Reiss"
+},{
+  "evidencia": "Conny se ve obligado a matar a Daz y Samuel Linke-Jackson",
+  "origen": "Conny Springer",
+  "tipo": "enemigo_de",
+  "destino": "Daz"
+},{
+  "evidencia": "Conny se ve obligado a matar a Daz y Samuel Linke-Jackson",
+  "origen": "Conny Springer",
+  "tipo": "enemigo_de",
+  "destino": "Samuel Linke-Jackson"
+}]

@@ -1,0 +1,199 @@
+evidencia,src,rel,dst
+"Eren Jaeger, quien presenci cmo uno de los titanes devor a su madre",Eren Yeager,enemigo_de,Titn Colosal
+"Mikasa, su amiga acogida por su familia",Mikasa Ackerman,familia_de,Eren Yeager
+"Eren, en compaa de Mikasa y Armin, se unen al ejrcito",Mikasa Ackerman,aliado_de,Armin Arlert
+"Eren, en compaa de Mikasa y Armin, se unen al ejrcito",Eren Yeager,aliado_de,Armin Arlert
+la aparicin de un Titn Colosal provoc el avance de los titanes regulares,Titn Colosal,enemigo_de,Humanidad
+"El Titn Acorazado, quien, con una envestida a gran velocidad sobre la puerta interior",Titn Acorazado,enemigo_de,Humanidad
+"Eren, en compaa de Mikasa y Armin, se unen al ejrcito para iniciar su entrenamiento como futuros soldados",Eren Yeager,subordinado_de,Ejrcito
+"Mikasa, su amiga acogida por su familia",Mikasa Ackerman,protege_a,Eren Yeager
+"Despus de lo sucedido con Eren y Armin, ahora Mikasa tendr su momento.",Mikasa Ackerman,aliado_de,Eren Yeager
+"Mikasa, Armin y Connie vuelven a encarrilarse",Mikasa Ackerman,aliado_de,Conny Springer
+"Mikasa, Armin y Connie vuelven a encarrilarse",Armin Arlert,aliado_de,Conny Springer
+Eren finalmente est a los brazos de sus compaeros y amigos.,Eren Yeager,aliado_de,Mikasa Ackerman
+"Eren, Armin y Mikasa se ven envueltos",Armin Arlert,aliado_de,Mikasa Ackerman
+Los jvenes cadetes estarn dispuestos a dar lo mejor de s para la defensa,Eren Yeager,subordinado_de,Dot Pixis
+Los jvenes cadetes estarn dispuestos a dar lo mejor de s para la defensa,Armin Arlert,subordinado_de,Dot Pixis
+Los jvenes cadetes estarn dispuestos a dar lo mejor de s para la defensa,Mikasa Ackerman,subordinado_de,Dot Pixis
+El comandante Pixis ahora estar a cargo de todo,Dot Pixis,lidera_a,Eren Yeager
+Armin hiciera todo lo posible por despertar a Eren de su descanso,Armin Arlert,protege_a,Eren Yeager
+observado por el comandante Erwin y Levi.,Erwin Smith,lidera_a,Levi Ackerman
+Eren ahora est en posesin del Cuerpo de Exploracin.,Cuerpo de Exploracin,lidera_a,Eren Yeager
+observado por el comandante Erwin y Levi.,Erwin Smith,comanda_a,Eren Yeager
+observado por el comandante Erwin y Levi.,Levi Ackerman,subordinado_de,Erwin Smith
+el Cuerpo de Exploracin inicia su 57 expedicin,Erwin Smith,lidera_a,Cuerpo de Exploracin
+el escuadrn de Levi,Levi Ackerman,lidera_a,Eren Yeager
+Krista va a su rescate,Historia Reiss,aliado_de,Jean Kirschtein
+Krista va a su rescate,Historia Reiss,aliado_de,Armin Arlert
+Krista va a su rescate,Historia Reiss,aliado_de,Reiner Braun
+persecucin del escuadrn de Levi por la Titn Hembra,Annie Leonhart,nombre_titan_de,Titn Femenina
+persecucin del escuadrn de Levi por la Titn Hembra,Annie Leonhart,enemigo_de,Eren Yeager
+Eren piensa enfrentarla transformndose,Eren Yeager,nombre_titan_de,Titn de Ataque
+"Erwin reflexiona la hiptesis de que haya alguien dentro del cuerpo de la Titn Hembra, que est hacindose pasar por uno del Cuerpo de Exploracin",Erwin Smith,enemigo_de,Annie Leonhart
+"Jean, Armin y Reiner quedan inmovilizados",Jean Kirschtein,aliado_de,Armin Arlert
+"Jean, Armin y Reiner quedan inmovilizados",Armin Arlert,aliado_de,Reiner Braun
+la infiltrada matara a Gunther,Annie Leonhart,enemigo_de,Gunther Schultz
+esta se convierte en titn,Titn Femenina,nombre_titan_de,Annie Leonhart
+Eren sigue confiando en su tropa,Eren Yeager,aliado_de,Levi Ackerman
+son asesinados por la Titn Hembra,Titn Femenina,enemigo_de,Eren Yeager
+Eren vuelve muy enojado convirtindose en titn,Titn de Ataque,nombre_titan_de,Eren Yeager
+Mikasa y Levi la siguen sin que esta se d cuenta,Mikasa Ackerman,aliado_de,Levi Ackerman
+Mikasa y Levi logran neutralizar a la Titn Hembra,Mikasa Ackerman,enemigo_de,Annie Leonhart
+Armin trata de escapar con l,Armin Arlert,aliado_de,Eren Yeager
+pide ayuda a Annie,Armin Arlert,aliado_de,Annie Leonhart
+Eren debe de tomar una decisin importante al estar impactado sobre la identidad de la Titn Hembra,Eren Yeager,enemigo_de,Annie Leonhart
+Hange y su equipo descubren un titn sellado,Hange Zo,lidera_a,Cuerpo de Exploracin
+todos los soldados son enviados por Mike Zacharius,Mike Zacharius,comanda_a,Cuerpo de Exploracin
+es capturado por un misterioso titn cubierto de pelo que es capaz de hablar,Zeke Yeager,nombre_titan_de,Titn Bestia
+El Titn Bestia le quita su equipo y lo deja ser devorado por los otros titanes,Zeke Yeager,enemigo_de,Mike Zacharius
+"despus de partir, escucha al titn que se encuentra sobre su hogar darle la bienvenida",Conny Springer,enemigo_de,Titn Mandbula
+el pastor Nick ... da el nombre de alguien que puede hacerlo: Krista Lenz,Krista Lenz,aliado_de,Pastor Nick
+luego de que Reiner sacara esos pensamientos de su mente,Reiner Braun,aliado_de,Conny Springer
+"Ymir decida actuar, lanzndose contra los titanes y revelando su secreto: puede transformarse en titn",Ymir,nombre_titan_de,Titn Mandbula
+Reiner le revela a Eren que l es el Titn Acorazado,Reiner Braun,nombre_titan_de,Titn Acorazado
+Bertolt el Titn Colosal,Bertholt Hoover,nombre_titan_de,Titn Colosal
+Krista le revela su verdadero nombre: Historia.,Historia Reiss,aliado_de,Ymir
+Eren recuerda las tcnicas que Annie le ense durante sus das de entrenamiento,Annie Leonhart,mentor_de,Eren Yeager
+"Sorpresivamente, Reiner le revela a Eren que l es el Titn Acorazado y Bertolt el Titn Colosal",Reiner Braun,enemigo_de,Eren Yeager
+Historia intenta convencer a Hange de que Ymir no es una enemiga de la humanidad,Hange Zo,aliado_de,Cuerpo de Exploracin
+Reiner le revela a Eren que l es el Titn Acorazado y Bertolt el Titn Colosal y le pide acompaarlos a su ciudad natal.,Reiner Braun,aliado_de,Bertholt Hoover
+El combate entre Eren y el Titn Acorazado,Eren Yeager,enemigo_de,Titn Acorazado
+Eren e Ymir son secuestrados por Reiner y Bertolt,Bertholt Hoover,enemigo_de,Eren Yeager
+Hannes intenta animar a Mikasa y Armin,Hannes,aliado_de,Mikasa Ackerman
+Hannes intenta animar a Mikasa y Armin,Hannes,aliado_de,Armin Arlert
+Ymir est obsesionada con llevarse a Historia con ella,Ymir,aliado_de,Historia Reiss
+Titn Acorazado,Titn Acorazado,nombre_titan_de,Reiner Braun
+Titn Colosal,Titn Colosal,nombre_titan_de,Bertholt Hoover
+el comandante Erwin... prepara una operacin de rescate,Erwin Smith,aliado_de,Eren Yeager
+los miembros del Cuerpo les dan caza para intentar salvar a Eren y a Historia,Cuerpo de Exploracin,protege_a,Historia Reiss
+el titn que devor a su madre hace cinco aos,Titn Sonriente,enemigo_de,Eren Yeager
+Hannes intenta combatir contra el titn y vengar a Carla,Hannes,aliado_de,Eren Yeager
+vengar a Carla por lo ocurrido aquel da en Shiganshina,Carla Yeager,familia_de,Eren Yeager
+el capitn Levi y su nuevo escuadrn,Levi Ackerman,lidera_a,Escuadrn Levi
+la Polica Militar Central,Kenny Ackerman,lidera_a,Polica Militar Central
+la visita inesperada de Kenny,Kenny Ackerman,enemigo_de,Levi Ackerman
+perder a los miembros del escuadrn Hange,Hange Zo,aliado_de,Levi Ackerman
+Rod Reiss se reencuentra con su hija Historia,Rod Reiss,padre_de,Historia Reiss
+"Erwin le revela su plan de destronar al actual rey y sustituirlo por la legtima heredera al trono, Historia",Erwin Smith,aliado_de,Historia Reiss
+Levi convence a Dimo Reeves de unirse al Cuerpo de Exploracin,Dimo Reeves,aliado_de,Levi Ackerman
+Al reunirse con el comandante Pixis de las Tropas de Guarnicin,Dot Pixis,lidera_a,Tropas de Guarnicin
+Levi y su escuadrn,Levi Ackerman,lidera_a,Escuadrn de Levi
+Hange y Moblit en colaboracin con Flegel,Hange Zo,aliado_de,Moblit Berner
+Grisha haba encontrado a la Familia Reiss con el objetivo de robar el poder,Grisha Yeager,enemigo_de,Familia Reiss
+tras una breve batalla. A las afueras de la capilla Reiss,Grisha Yeager,transmite_titan_a,Eren Yeager
+"Rod relata que ese mismo da, Grisha haba encontrado a la Familia Reiss con el objetivo de robar el poder que se encontraba en posesin de su hija mayor Frieda",Grisha Yeager,enemigo_de,Frieda Reiss
+Rod prepara a Historia para que sea ella quien recupere el poder que Grisha le rob a la Familia Reiss en el pasado,Rod Reiss,padre_de,Frieda Reiss
+l fue quien acab con la vida de su padre al haberlo devorado,Grisha Yeager,padre_de,Eren Yeager
+ayudar a su compaero en aprietos,Historia Reiss,aliado_de,Eren Yeager
+null,Titn Fundador,nombre_titan_de,Frieda Reiss
+consiguen la ayuda de estos,Marlowe Freudenberg,aliado_de,Levi Ackerman
+Historia mata a su padre cortando el punto vital del titn,Historia Reiss,familia_de,Rod Reiss
+Kenny Ackerman... el hermano mayor de su difunta madre,Kenny Ackerman,familia_de,Levi Ackerman
+el tiempo que pas cuidando a Levi,Kenny Ackerman,mentor_de,Levi Ackerman
+Historia se presenta como la autntica reina de las murallas,Historia Reiss,lidera_a,Cuerpo de Exploracin
+el Cuerpo de Exploracin toma la decisin de matar a Rod,Cuerpo de Exploracin,enemigo_de,Rod Reiss
+el instructor de reclutas Shadis en los recuerdos de su padre,Keith Shadis,mentor_de,Eren Yeager
+tras la transformacin de Rod Reiss en un titn,Rod Reiss,nombre_titan_de,Titn Fundador
+los miembros del Cuerpo de Exploracin llevan a cabo una delicada maniobra para derrotar a Rod Reiss,Levi Ackerman,aliado_de,Historia Reiss
+Levi recibi de Kenny poco antes de su muerte,Levi Ackerman,aliado_de,Kenny Ackerman
+Erwin ordena dar inicio al plan,Erwin Smith,lidera_a,Eren Yeager
+Eren desciende al interior de Shiganshina y se transforma en titn para combatir a su nmesis Reiner,Eren Yeager,enemigo_de,Reiner Braun
+reaparecen Reiner Braun y el Titn Bestia,Reiner Braun,aliado_de,Zeke Yeager
+el Titn Bestia arroje a Bertolt,Zeke Yeager,aliado_de,Bertholt Hoover
+Jean comanda al Escuadrn de Levi,Levi Ackerman,lidera_a,Jean Kirschtein
+Eren y las lanzas relmpago,Eren Yeager,aliado_de,Jean Kirschtein
+Zeke extermina al resto de los reclutas,Zeke Yeager,enemigo_de,Erwin Smith
+Levi logra acercarse por sorpresa y vencerlo,Levi Ackerman,enemigo_de,Zeke Yeager
+Titn Cuadrpedo que interviene y salva a Zeke,Titn Cuadrpedo,aliado_de,Zeke Yeager
+Hange logran vencer al Titn Acorazado,Hange Zo,enemigo_de,Reiner Braun
+"Zeke se parece a su padre, Grisha",Grisha Yeager,padre_de,Zeke Yeager
+Armin Arlert es el heredero de los poderes del Titn Colosal,Titn Colosal,nombre_titan_de,Armin Arlert
+"Un pequeo Grisha se embarca en una breve aventura, junto a su hermana menor Faye",Grisha Yeager,familia_de,Faye Yeager
+detienen la pelea entre Mikasa y Levi,Mikasa Ackerman,enemigo_de,Levi Ackerman
+Eren pide a Levi que le entregue el suero de titn,Eren Yeager,subordinado_de,Levi Ackerman
+"su futura esposa Dina Fritz, con quien tiene un hijo llamado Zeke",Grisha Yeager,cnyuge_de,Dina Fritz
+su futura esposa Dina Fritz,Dina Fritz,familia_de,Zeke Yeager
+"Grisha es salvado por Kruger, quin le revela ser el bho",Eren Kruger,mentor_de,Grisha Yeager
+"Kruger deber hacer que Grisha herede su poder de titn, el llamado Titn de Ataque",Titn de Ataque,nombre_titan_de,Eren Kruger
+"Kruger deber hacer que Grisha herede su poder de titn, el llamado Titn de Ataque",Titn de Ataque,nombre_titan_de,Grisha Yeager
+Zeke Jaeger y Reiner Braun puedan comenzar el ataque,Zeke Yeager,aliado_de,Reiner Braun
+El Titn Carguero y el Mandbula se encargan de despejar las trincheras,Titn Carguero,aliado_de,Titn Mandbula
+plan que fracasa por la traicin de Zeke,Zeke Yeager,traicion_a,Grisha Yeager
+"Reiner Braun comparte algunas de sus experiencias en la isla, desconcertando a su prima Gabi",Reiner Braun,familia_de,Gabi Braun
+"Falco Grice sigue luchando con su entrenamiento como Guerrero, convencindose cada vez ms de que no tiene esperanza de heredar el Titn Blindado y salvar la vida de Gabi Braun",Falco Grice,familia_de,Gabi Braun
+Marcel lo haba elegido para heredar el Titn Blindado en lugar de su hermano,Marcel Galliard,hermano_de,Porco Galliard
+"Reiner Braun recuerda sus ltimos das de entrenamiento como Guerrero, cuando l, Bertholdt Hoover, Annie Leonhart y Marcel Galliard fueron enviados a la Isla Paradis",Reiner Braun,aliado_de,Bertholdt Hoover
+"Reiner Braun recuerda sus ltimos das de entrenamiento como Guerrero, cuando l, Bertholdt Hoover, Annie Leonhart y Marcel Galliard fueron enviados a la Isla Paradis",Reiner Braun,aliado_de,Annie Leonhart
+"Willy Tybur, el lder de la familia Tybur, poseedora del Titn Martillo de Guerra",Willy Tybur,nombre_titan_de,Titn Martillo de Guerra
+Zeke Jaeger informa a los Guerreros,Zeke Yeager,lidera_a,Reiner Braun
+"Theo Magath se encuentra con Willy Tybur, el lder de la familia Tybur",Theo Magath,aliado_de,Willy Tybur
+El Titn Fundador ha pasado ahora a manos de Eren,Eren Yeager,nombre_titan_de,Titn Fundador
+Zeke Jaeger informa a los Guerreros y a Colt Grice,Zeke Yeager,lidera_a,Colt Grice
+Marcel lo haba elegido para heredar el Titn Blindado,Marcel Galliard,mentor_de,Reiner Braun
+Willy Tybur y Theo Magath son conscientes de que sus enemigos probablemente atacarn el evento,Willy Tybur,aliado_de,Theo Magath
+Lara Tybur se transforma en el Titn Martillo de Guerra,Lara Tybur,nombre_titan_de,Titn Martillo de Guerra
+Eren es salvado por Levi Ackermann,Levi Ackerman,protege_a,Eren Yeager
+Pieck se muestra inicialmente optimista sobre las posibilidades de Marley,Pieck Finger,leal_a,Marley
+Pieck y Porco Galliard... presencian la aparicin del Cuerpo de Exploracin,Pieck Finger,aliado_de,Porco Galliard
+Falco Grice interviene... a punto de ser asesinada cuando Falco Grice interviene,Falco Grice,protege_a,Pieck Finger
+Zeke en realidad estaba trabajando con el Cuerpo de Exploracin,Zeke Yeager,aliado_de,Cuerpo de Exploracin
+Falco Grice intenta detenerla [a Gabi Braun],Falco Grice,aliado_de,Gabi Braun
+"Zeke Yeager, quien les transmite un plan para proteger al pueblo eldiano",Zeke Yeager,lidera_a,Voluntarios Anti-Marleyanos
+Hange Zo est descontenta con Eren,Hange Zo,rival_de,Eren Yeager
+Jean culpa las acciones de Eren por su prdida,Jean Kirschtein,enemigo_de,Eren Yeager
+"antes de que el hermano de Falco, Colt, pueda detenerlos",Colt Grice,familia_de,Falco Grice
+Zeke Jaeger y los Voluntarios Anti-Marleyanos,Zeke Yeager,aliado_de,Voluntarios Anti-Marleyanos
+"Kiyomi Azumabito, present un plan en tres partes",Kiyomi Azumabito,enviada_de,Hizuru
+el comportamiento de Eren Jaeger desconcierta a quienes lo rodean,Eren Yeager,enemigo_de,Ejrcito de Paradis
+Gabi Braun y Falco Grice escapan de la prisin,Gabi Braun,familia_de,Reiner Braun
+"Kaya, una de las hurfanas que vive y trabaja con ellos",Kaya,protegida_por,Familia Braus
+Nicolo atiende a la familia Braus en el restaurante,Nicolo,aliado_de,Familia Braus
+Nicolo ataca a Gabi con una botella de vino cuando se entera de que ella es quien mat a Sasha Braus,Nicolo,enemigo_de,Gabi Braun
+Dhalis Zachary es asesinado por una bomba colocada por los jaegeristas,Dhalis Zachary,enemigo_de,Eren Yeager
+Hange Zo se ve obligada a lidiar con la insubordinacin cuando Floch Forster,Floch Forster,subordinado_de,Eren Yeager
+Onyankopon le cuenta a Hange Zo que Yelena fue quien los organiz,Yelena,lidera_a,Voluntarios Anti-Marleyanos
+Armin cuestiona los motivos de Eren para atacar a Liberio,Armin Arlert,enemigo_de,Eren Yeager
+criticara Armin por dejarse influenciar por los recuerdos de Bertholdt Hoover,Bertholdt Hoover,nombre_titan_de,Armin Arlert
+Levi Ackermann recibe la noticia de la muerte de Dhalis Zachary y le indica a un mensajero que informe a Dot Pyxis,Levi Ackerman,subordinado_de,Dhalis Zachary
+Zeke se libera de sus ataduras y emite un grito penetrante,Zeke Yeager,enemigo_de,Levi Ackerman
+Floch Forster lidera a los Jaegeristas,Floch Forster,lidera_a,Jaegeristas
+jura heredar el Titn Bestia de l,Tom Xaver,mentor_de,Zeke Yeager
+"Pieck, disfrazada, se acerca a Eren y afirma que desea ayudarlo a destruir Marley",Pieck Finger,enemigo_de,Eren Yeager
+Eren lucha junto a los Jaegeristas contra los marleyanos,Eren Yeager,aliado_de,Jaegeristas
+"Porco Galliard, Pieck Finger y Gabi Braun escapan del enfrentamiento",Porco Galliard,aliado_de,Pieck Finger
+se encuentran con el General Theo Magath,Theo Magath,lidera_a,Porco Galliard
+Armin Arlert intenta sugerir que Eren solo est aparentando cooperar con Yelena,Yelena,aliado_de,Eren Yeager
+null,Zeke Yeager,hermano_de,Eren Yeager
+null,Titn Bestia,nombre_titan_de,Zeke Yeager
+null,Titn Mandbula,nombre_titan_de,Porco Galliard
+null,Titn Carro,nombre_titan_de,Pieck Finger
+null,Titn Fundador,nombre_titan_de,Eren Yeager
+quien comienza a repeler a los dems Titanes que lo atacan,Zeke Yeager,protege_a,Eren Yeager
+Cuando Falco Grice sale de la sede... avista a su hermano Colt,Colt Grice,hermano_de,Falco Grice
+"Gabi Braun, quien finalmente se da cuenta de que no hay demonios en la isla",Gabi Braun,aliado_de,Falco Grice
+Zeke ordena al recin transformado Falco que ataque a Reiner Braun,Falco Grice,nombre_titan_de,Titn Mandbula
+Zeke ordena al recin transformado Falco que ataque a Reiner Braun,Falco Grice,enemigo_de,Reiner Braun
+"Gabi Braun, quien le dispara en el cuello",Gabi Braun,enemigo_de,Eren Yeager
+Grisha revela que fue llevado aqu por recuerdos futuros que recibi a travs del Titn de Ataque,Grisha Yeager,nombre_titan_de,Titn de Ataque
+Grisha planea matarla para obtener el Titn Fundador,Frieda Reiss,nombre_titan_de,Titn Fundador
+la familia real sola dar rdenes a su ancestro Ymir,Ymir Fritz,ancestro_de,Historia Reiss
+Zeke ordena a Ymir Fritz que elimine la capacidad,Zeke Yeager,comanda_a,Ymir Fritz
+Eren Jaeger le confi sus planes hace diez meses.,Floch Forster,leal_a,Eren Yeager
+Hange Zo y Levi Ackermann llegan a un acuerdo para trabajar juntos con Theo Magath y Pieck Finger.,Hange Zo,aliado_de,Theo Magath
+Hange Zo y Levi Ackermann llegan a un acuerdo para trabajar juntos con Theo Magath y Pieck Finger.,Levi Ackerman,aliado_de,Pieck Finger
+Armin Arlelt y Gabi Braun intentan alcanzar a Conny Springer antes de que pueda sacrificar a Falco Grice,Armin Arlert,protege_a,Falco Grice
+Gabi Braun salva a Kaya de un Titn,Gabi Braun,protege_a,Kaya
+Onyankopon intenta apelar a Jean Kirschtein para que lo comprenda,Onyankopon,aliado_de,Jean Kirschtein
+Hitch Dreyse se reencuentra inesperadamente con Annie Leonhart y la ayuda a escapar,Hitch Dreyse,aliado_de,Annie Leonhart
+Reiner Braun asume la responsabilidad de eso [muerte de Marco Bodt],Reiner Braun,traicion_a,Marco Bodt
+su madre para hacerla humana nuevamente,Conny Springer,familia_de,Madre de Conny Springer
+Annie explica los complejos sentimientos... lo nico que quiere hacer ahora es reunirse con su padre.,Annie Leonhart,familia_de,Padre de Annie Leonhart
+"Mikasa Ackermann y otros, donde pueden ser protegidos mientras Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas.",Mikasa Ackerman,aliado_de,Annie Leonhart
+"Mikasa Ackermann y otros, donde pueden ser protegidos mientras Annie Leonhart y Reiner Braun utilizan sus Titanes para luchar contra los Jaegeristas.",Mikasa Ackerman,aliado_de,Reiner Braun
+Floch Forster decide que sera ms seguro eliminar a los Azumabito,Floch Forster,enemigo_de,Kiyomi Azumabito
+"l [Magath] se queda atrs. Junto con Keith Sadies, Magath aborda un crucero",Theo Magath,aliado_de,Keith Shadis
+"Eren Jaeger abandon a los Exploradores y comenz a actuar por su cuenta, dicindoles que seguira el plan de su hermano Zeke.",Eren Yeager,hermano_de,Zeke Yeager
+cmo confi en Floch Forster que solo pretenda seguir el plan de Zeke,Eren Yeager,aliado_de,Floch Forster
+cmo intent sin xito persuadir a Historia Reiss de luchar o huir,Eren Yeager,aliado_de,Historia Reiss
+Conny se ve obligado a matar a Daz y Samuel Linke-Jackson,Conny Springer,enemigo_de,Daz
+Conny se ve obligado a matar a Daz y Samuel Linke-Jackson,Conny Springer,enemigo_de,Samuel Linke-Jackson
